@@ -1,0 +1,7 @@
+jwt:
+  secret_key: a-very-strong-and-secret-key-for-cheya-project-1228323712"
+
+
+  expires_in_hours: 72
+
+# mysql:
